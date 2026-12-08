@@ -130,6 +130,13 @@
     "tutor"
   ],
   "Archetype of Aggression": [],
+  "Archfiend of Ifnir": [
+    "removal",
+    "draw",
+    "board-wipe",
+    "card-advantage",
+    "evasion"
+  ],
   "Archmage Emeritus": [
     "draw",
     "card-advantage"
@@ -551,6 +558,11 @@
     "ramp"
   ],
   "Catharsis": [],
+  "Cathartic Pyre": [
+    "removal",
+    "draw",
+    "card-advantage"
+  ],
   "Cathedral of War": [],
   "Caustic Caterpillar": [
     "removal"
@@ -667,6 +679,7 @@
     "card-advantage"
   ],
   "Coastline Marauders": [],
+  "Collective Inferno": [],
   "Collective Resistance": [
     "removal"
   ],
@@ -1110,6 +1123,10 @@
     "ramp",
     "mana-dork"
   ],
+  "Elvish Rejuvenator": [
+    "ramp",
+    "card-advantage"
+  ],
   "Ember Hauler": [
     "removal"
   ],
@@ -1317,6 +1334,9 @@
   "Feral Ghoul": [
     "mill",
     "evasion"
+  ],
+  "Fertile Ground": [
+    "ramp"
   ],
   "Festering Thicket": [
     "draw",
@@ -2070,6 +2090,10 @@
   "Kitsune's Technique": [
     "mill"
   ],
+  "Knight of the White Orchid": [
+    "ramp",
+    "tutor"
+  ],
   "Kodama's Reach": [
     "ramp",
     "tutor"
@@ -2116,6 +2140,7 @@
     "lifegain"
   ],
   "Last Night Together": [],
+  "Lasting Tarfire": [],
   "Latch Seeker": [
     "evasion"
   ],
@@ -2475,6 +2500,10 @@
     "ramp",
     "tutor"
   ],
+  "Night's Whisper": [
+    "draw",
+    "card-advantage"
+  ],
   "Nightkin Ambusher": [
     "mill",
     "evasion"
@@ -2517,6 +2546,9 @@
     "removal",
     "lifegain"
   ],
+  "Oblivion Ring": [
+    "removal"
+  ],
   "Observed Stasis": [
     "removal",
     "draw",
@@ -2553,6 +2585,7 @@
     "ramp",
     "tutor"
   ],
+  "Opal Palace": [],
   "Open the Graves": [],
   "Opt": [
     "draw",
@@ -2964,6 +2997,10 @@
   "Riverchurn Monument": [
     "mill"
   ],
+  "Riveteers Overlook": [
+    "tutor",
+    "lifegain"
+  ],
   "Roamer's Routine": [
     "ramp",
     "tutor"
@@ -3098,6 +3135,10 @@
     "draw",
     "card-advantage"
   ],
+  "Sevinne's Reclamation": [
+    "ramp",
+    "recursion"
+  ],
   "Shadow Kin": [
     "mill"
   ],
@@ -3140,6 +3181,10 @@
     "draw",
     "tutor",
     "card-advantage"
+  ],
+  "Shimmercreep": [
+    "evasion",
+    "lifegain"
   ],
   "Shineshadow Snarl": [],
   "Shinestriker": [
@@ -3382,6 +3427,9 @@
     "ramp",
     "tutor",
     "sacrifice-outlet"
+  ],
+  "Springleaf Parade": [
+    "ramp"
   ],
   "Stalwart Successor": [
     "evasion"
@@ -3657,6 +3705,9 @@
   "Terastodon": [
     "removal"
   ],
+  "Terminate": [
+    "removal"
+  ],
   "Terramorphic Expanse": [
     "tutor"
   ],
@@ -3722,6 +3773,12 @@
     "mill",
     "recursion"
   ],
+  "The Mending of Dominaria": [
+    "ramp",
+    "mill",
+    "recursion",
+    "card-advantage"
+  ],
   "The Mindskinner": [
     "mill",
     "evasion"
@@ -3782,6 +3839,10 @@
     "draw",
     "card-advantage"
   ],
+  "Thriving Bluff": [],
+  "Thriving Grove": [],
+  "Thriving Heath": [],
+  "Thriving Isle": [],
   "Throatseeker": [
     "lifegain"
   ],
@@ -3799,6 +3860,9 @@
     "evasion"
   ],
   "Tifa, Martial Artist": [],
+  "Timeless Lotus": [
+    "ramp"
+  ],
   "Titan of Industry": [
     "removal",
     "lifegain"
@@ -3960,6 +4024,9 @@
     "card-advantage"
   ],
   "Venerated Rotpriest": [],
+  "Vengeful Regrowth": [
+    "recursion"
+  ],
   "Venomous Changeling": [],
   "Verdant Catacombs": [
     "tutor"
