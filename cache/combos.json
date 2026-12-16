@@ -1988,6 +1988,1209 @@
    }
   ]
  },
+ "1bd9fca2caa68ed2": {
+  "almost": [
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Shifting Woodland",
+     "Aftermath Analyst",
+     "Lotus Cobra",
+     "Zuran Orb"
+    ],
+    "id": "1315-3470-5720-5721",
+    "identity": "G",
+    "infinite": true,
+    "mana_needed": "{5}{G}{G}{G}",
+    "missing": [
+     "Shifting Woodland"
+    ],
+    "notes": "",
+    "popularity": 29363,
+    "prerequisites": "There are at least four card types among cards in your graveyard. You control at least eight lands.",
+    "produces": [
+     "Infinite colored mana",
+     "Infinite death triggers",
+     "Infinite landfall triggers",
+     "Infinite lifegain",
+     "Infinite lifegain triggers",
+     "Infinite creature LTB",
+     "Infinite creature sacrifice triggers"
+    ],
+    "requires": [],
+    "steps": "Activate Zuran Orb by sacrificing any land except Shifting Woodland, causing you to gain 2 life.\nRepeat step 1 until you control no other lands except Shifting Woodland.\nActivate Shifting Woodland's second ability by paying {2}{G}{G}, causing it to become a copy of Aftermath Analyst until end of turn.\nActivate Shifting Woodland by paying {3}{G} and sacrificing it, returning it and all other land cards from your graveyard to the battlefield tapped.\nWhen the lands enter the battlefield, Lotus Cobra triggers that many times, adding {G} for each land that entered the battlefield this way.\nRepeat.\nIf you control nine or more lands, this combo will net infinite mana due to Lotus Cobra's trigger.",
+    "url": "https://commanderspellbook.com/combo/1315-3470-5720-5721/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Shifting Woodland",
+     "Aftermath Analyst",
+     "Zuran Orb",
+     "Spelunking"
+    ],
+    "id": "1315-5478-5720-5721",
+    "identity": "G",
+    "infinite": true,
+    "mana_needed": "{5}{G}{G}{G}",
+    "missing": [
+     "Shifting Woodland"
+    ],
+    "notes": "",
+    "popularity": 21165,
+    "prerequisites": "There are at least four card types among cards in your graveyard. Lands you control and/or land cards in your graveyard that enter the battlefield untapped can tap to produce at least {5}{G}{G}{G}.",
+    "produces": [
+     "Infinite creature LTB",
+     "Infinite creature sacrifice triggers",
+     "Infinite death triggers",
+     "Infinite lifegain triggers",
+     "Infinite lifegain",
+     "Infinite mana lands you control can produce",
+     "Infinite landfall triggers"
+    ],
+    "requires": [],
+    "steps": "Activate Zuran Orb by sacrificing any land except Shifting Woodland, causing you to gain 2 life.\nRepeat step 1 until you control no other lands except Shifting Woodland.\nActivate Shifting Woodland's second ability by paying {2}{G}{G}, causing it to become a copy of Aftermath Analyst until end of turn.\nActivate Shifting Woodland by paying {3}{G} and sacrificing it, returning it and all other land cards from your graveyard to the battlefield untapped due to Spelunking.\nActivate any number of lands by tapping them, adding at least {5}{G}{G}{G}.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/1315-5478-5720-5721/"
+   },
+   {
+    "bracket_tag": "S",
+    "cards": [
+     "Glacial Chasm",
+     "Dryad of the Ilysian Grove",
+     "Ramunap Excavator"
+    ],
+    "id": "3946-4426-4572",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "",
+    "missing": [
+     "Glacial Chasm"
+    ],
+    "notes": "",
+    "popularity": 18491,
+    "prerequisites": "You control another land.",
+    "produces": [
+     "Prevent all damage that would be dealt to you",
+     "Lock"
+    ],
+    "requires": [],
+    "steps": "Play Glacial Chasm either from your hand or from your graveyard.\nWhen Glacial Chasm enters the battlefield, its second ability triggers, causing you to sacrifice another land you control.\nPlay any land from your graveyard.\nAt the beginning of your next upkeep, Glacial Chasm's cumulative upkeep ability triggers, allowing you to choose not to pay the cost and sacrifice it instead.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/3946-4426-4572/"
+   },
+   {
+    "bracket_tag": "S",
+    "cards": [
+     "Glacial Chasm",
+     "Oracle of Mul Daya",
+     "Ramunap Excavator"
+    ],
+    "id": "3946-4426-5449",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "",
+    "missing": [
+     "Glacial Chasm"
+    ],
+    "notes": "",
+    "popularity": 17886,
+    "prerequisites": "You control another land.",
+    "produces": [
+     "Prevent all damage that would be dealt to you",
+     "Lock"
+    ],
+    "requires": [],
+    "steps": "Play Glacial Chasm either from your hand or from your graveyard.\nWhen Glacial Chasm enters the battlefield, its second ability triggers, causing you to sacrifice another land you control.\nPlay any land from your graveyard.\nAt the beginning of your next upkeep, Glacial Chasm's cumulative upkeep ability triggers, allowing you to choose not to pay the cost and sacrifice it instead.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/3946-4426-5449/"
+   },
+   {
+    "bracket_tag": "S",
+    "cards": [
+     "Glacial Chasm",
+     "Zuran Orb",
+     "Ramunap Excavator"
+    ],
+    "id": "1315-3946-4426",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "",
+    "missing": [
+     "Glacial Chasm"
+    ],
+    "notes": "",
+    "popularity": 16433,
+    "prerequisites": "You control at least one additional land. Your life total is at least three.",
+    "produces": [
+     "Prevent all damage that would be dealt to you",
+     "Lock"
+    ],
+    "requires": [],
+    "steps": "Play Glacial Chasm either from your hand or from your graveyard.\nWhen Glacial Chasm enters the battlefield, its second ability triggers, causing you to sacrifice another land you control.\nPass the turn.\nAt the beginning of your next upkeep, Glacial Chasm's cumulative upkeep ability triggers, causing you to put an age counter on it and lose 2 life.\nPlay any land from your graveyard.\nPass the turn.\nAt the beginning of your next upkeep, Glacial Chasm's cumulative upkeep ability triggers.\nHolding priority, activate Zuran Orb by sacrificing Glacial Chasm, causing you to gain two life.\nResolve the Glacial Chasm trigger, doing nothing.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/1315-3946-4426/"
+   },
+   {
+    "bracket_tag": "S",
+    "cards": [
+     "Glacial Chasm",
+     "Oracle of Mul Daya",
+     "Conduit of Worlds"
+    ],
+    "id": "3946-4935-5449",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "",
+    "missing": [
+     "Glacial Chasm"
+    ],
+    "notes": "",
+    "popularity": 13078,
+    "prerequisites": "You control another land.",
+    "produces": [
+     "Prevent all damage that would be dealt to you",
+     "Lock"
+    ],
+    "requires": [],
+    "steps": "Play Glacial Chasm either from your hand or from your graveyard.\nWhen Glacial Chasm enters the battlefield, its second ability triggers, causing you to sacrifice another land you control.\nPlay any land from your graveyard.\nAt the beginning of your next upkeep, Glacial Chasm's cumulative upkeep ability triggers, allowing you to choose not to pay the cost and sacrifice it instead.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/3946-4935-5449/"
+   },
+   {
+    "bracket_tag": "S",
+    "cards": [
+     "Glacial Chasm",
+     "Dryad of the Ilysian Grove",
+     "Conduit of Worlds"
+    ],
+    "id": "3946-4572-4935",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "",
+    "missing": [
+     "Glacial Chasm"
+    ],
+    "notes": "",
+    "popularity": 13060,
+    "prerequisites": "You control another land.",
+    "produces": [
+     "Prevent all damage that would be dealt to you",
+     "Lock"
+    ],
+    "requires": [],
+    "steps": "Play Glacial Chasm either from your hand or from your graveyard.\nWhen Glacial Chasm enters the battlefield, its second ability triggers, causing you to sacrifice another land you control.\nPlay any land from your graveyard.\nAt the beginning of your next upkeep, Glacial Chasm's cumulative upkeep ability triggers, allowing you to choose not to pay the cost and sacrifice it instead.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/3946-4572-4935/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Kodama of the East Tree",
+     "Gruul Turf",
+     "Scute Swarm"
+    ],
+    "id": "573-1479-2907",
+    "identity": "RG",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Kodama of the East Tree"
+    ],
+    "notes": "",
+    "popularity": 11876,
+    "prerequisites": "You are able to play a land this turn.",
+    "produces": [
+     "Infinite creature tokens",
+     "Infinite landfall triggers",
+     "Infinite creature ETB"
+    ],
+    "requires": [],
+    "steps": "Play Gruul Turf.\nWhen Gruul Turf enters the battlefield, it, Scute Swarm, and Kodama of the East Tree trigger.\nResolve the Kodama of the East Tree trigger, choosing not to put anything from your hand onto the battlefield.\nResolve the Gruul Turf trigger, returning it from the battlefield to your hand.\nResolve the Scute Swarm trigger, creating a token.\nWhen the token enters the battlefield, Kodama triggers, putting Gruul Turf from your hand onto the battlefield.\nWhen Gruul Turf enters the battlefield, it and Scute Swarm trigger.\nRepeat from step 4.",
+    "url": "https://commanderspellbook.com/combo/573-1479-2907/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Kodama of the East Tree",
+     "Gruul Turf",
+     "Omnath, Locus of Rage"
+    ],
+    "id": "573-1479-4862",
+    "identity": "RG",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Kodama of the East Tree"
+    ],
+    "notes": "",
+    "popularity": 11066,
+    "prerequisites": "You are able to play a land this turn.",
+    "produces": [
+     "Infinite creature tokens",
+     "Infinite creature ETB",
+     "Infinite landfall triggers"
+    ],
+    "requires": [],
+    "steps": "Play Gruul Turf.\nWhen Gruul Turf enters the battlefield, it, Omnath, and Kodama of the East Tree trigger.\nResolve the Kodama of the East Tree trigger, choosing not to put anything from your hand onto the battlefield.\nResolve the Gruul Turf trigger, returning it from the battlefield to your hand.\nResolve the Omnath trigger, creating a token.\nWhen the token enters the battlefield, Kodama triggers, putting Gruul Turf from your hand onto the battlefield.\nWhen Gruul Turf enters the battlefield, it and Omnath trigger.\nRepeat from step 4.",
+    "url": "https://commanderspellbook.com/combo/573-1479-4862/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Springbloom Druid",
+     "Springheart Nantuko",
+     "Spelunking"
+    ],
+    "id": "5478-5702-7401",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "{1}{G}",
+    "missing": [
+     "Springheart Nantuko"
+    ],
+    "notes": "You can perform this combo if half the basic lands in your library aren't Forests, but you won't be able to grab all basic lands unless you supplement {G} to compensate. While you will put all basic lands onto the battlefield, you'll have to sacrifice half of them to continue the combo. This won't affect how many landfall triggers, ETB triggers and creature tokens you get however.",
+    "popularity": 7564,
+    "prerequisites": "You have a land card in hand. You are able to play a land this turn. At least half of the basic lands in your library are Forests.",
+    "produces": [
+     "Near-infinite creature ETB",
+     "Near-infinite creature tokens",
+     "Near-infinite landfall triggers",
+     "Put all basic lands from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Play a land.\nWhen the land enters, Springheart Nantuko triggers, causing you to pay {1}{G} to create a token copy of Springbloom Druid.\nWhen the Springbloom Druid token enters, it triggers, causing you to sacrifice a land, then search your library for a basic Forest and another basic land and put them onto the battlefield untapped due to Spelunking \nWhen the basic lands enter, Springheart Nantuko triggers twice.\nHolding priority, activate both lands by tapping them, adding {1}{G}.\nResolve the first Springheart Nantuko trigger, choosing not to pay and creating a 1/1 Insect creature token.\nResolve the second Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Springbloom Druid.\nRepeat from step 3 until your library contains no basic lands.",
+    "url": "https://commanderspellbook.com/combo/5478-5702-7401/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Springbloom Druid",
+     "Springheart Nantuko",
+     "Horizon Explorer"
+    ],
+    "id": "5702-6763-7401",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "{1}{G}",
+    "missing": [
+     "Springheart Nantuko"
+    ],
+    "notes": "You can perform this combo if half the basic lands in your library aren't Forests, but you won't be able to grab all basic lands unless you supplement {G} to compensate. While you will put all basic lands onto the battlefield, you'll have to sacrifice half of them to continue the combo. This won't affect how many landfall triggers, ETB triggers and creature tokens you get however.",
+    "popularity": 6811,
+    "prerequisites": "You have a land card in hand. You are able to play a land this turn. At least half of the basic lands in your library are Forests.",
+    "produces": [
+     "Near-infinite creature ETB",
+     "Near-infinite creature tokens",
+     "Near-infinite landfall triggers",
+     "Put all basic lands from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Play a land.\nWhen the land enters, Springheart Nantuko triggers, causing you to pay {1}{G} to create a token copy of Springbloom Druid.\nWhen the Springbloom Druid token enters, it triggers, causing you to sacrifice a land, then search your library for a basic Forest and another basic land and put them onto the battlefield untapped due to Horizon Explorer \nWhen the basic lands enter, Springheart Nantuko triggers twice.\nHolding priority, activate both lands by tapping them, adding {1}{G}.\nResolve the first Springheart Nantuko trigger, choosing not to pay and creating a 1/1 Insect creature token.\nResolve the second Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Springbloom Druid.\nRepeat from step 3 until your library contains no basic lands.",
+    "url": "https://commanderspellbook.com/combo/5702-6763-7401/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Kodama of the East Tree",
+     "Arid Archway",
+     "Scute Swarm"
+    ],
+    "id": "1479-2907-5621",
+    "identity": "G",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Kodama of the East Tree"
+    ],
+    "notes": "",
+    "popularity": 4989,
+    "prerequisites": "You are able to play a land this turn.",
+    "produces": [
+     "Infinite creature ETB",
+     "Infinite creature tokens",
+     "Infinite landfall triggers"
+    ],
+    "requires": [],
+    "steps": "Play Arid Archway.\nWhen Arid Archway enters the battlefield, it, Scute Swarm, and Kodama of the East Tree trigger.\nResolve the Kodama of the East Tree trigger, choosing not to put anything from your hand onto the battlefield.\nResolve the Arid Archway trigger, returning it from the battlefield to your hand.\nResolve the Scute Swarm trigger, creating a token.\nWhen the token enters the battlefield, Kodama triggers, putting Arid Archway from your hand onto the battlefield.\nWhen Arid Archway enters the battlefield, it and Scute Swarm trigger.\nRepeat from step 4.",
+    "url": "https://commanderspellbook.com/combo/1479-2907-5621/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Lotus Cobra",
+     "Scute Swarm"
+    ],
+    "id": "880-2907-3470",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 4632,
+    "prerequisites": "You control an additional creature.",
+    "produces": [
+     "Near-infinite creature tokens",
+     "Near-infinite creature ETB",
+     "Put all lands with a basic land type from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature, causing you to search your library for a land card with a basic land type and put it onto the battlefield tapped.\nWhen the land enters the battlefield Lotus Cobra and each Scute Swarm you control trigger.\nResolve the Lotus Cobra trigger, adding {1}.\nResolve the Scute Swarm trigger(s), creating that many creature tokens.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-2907-3470/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Kodama of the East Tree",
+     "Gruul Turf",
+     "Felidar Retreat"
+    ],
+    "id": "573-1479-2692",
+    "identity": "RGW",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Kodama of the East Tree"
+    ],
+    "notes": "",
+    "popularity": 4356,
+    "prerequisites": "You are able to play a land this turn.",
+    "produces": [
+     "Infinite creature tokens",
+     "Infinite creature ETB",
+     "Infinite landfall triggers"
+    ],
+    "requires": [],
+    "steps": "Play Gruul Turf.\nWhen Gruul Turf enters the battlefield, it, Felidar Retreat, and Kodama of the East Tree trigger.\nResolve the Kodama of the East Tree trigger, choosing not to put anything from your hand onto the battlefield.\nResolve the Gruul Turf trigger, returning it from the battlefield to your hand.\nResolve the Felidar Retreat trigger, creating a token.\nWhen the token enters the battlefield, Kodama triggers, putting Gruul Turf from your hand onto the battlefield.\nWhen Gruul Turf enters the battlefield, it and Felidar Retreat trigger.\nRepeat from step 4.",
+    "url": "https://commanderspellbook.com/combo/573-1479-2692/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Springheart Nantuko",
+     "Gruul Turf",
+     "Dryad of the Ilysian Grove",
+     "Spelunking"
+    ],
+    "id": "573-4572-5478-5702",
+    "identity": "RG",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Springheart Nantuko"
+    ],
+    "notes": "",
+    "popularity": 4030,
+    "prerequisites": "You are able to play a land this turn",
+    "produces": [
+     "Infinite creature tokens",
+     "Infinite landfall triggers",
+     "Infinite creature ETB",
+     "Infinite green mana",
+     "Infinite red mana"
+    ],
+    "requires": [],
+    "steps": "Play Gruul Turf. When it enters untapped due to Spelunking, Gruul Turf and Springheart Nantuko trigger.\nHolding priority, activate Gruul Turf by tapping it, adding {R}{G}.\nResolve the Gruul Turf trigger, returning it from the battlefield to your hand.\nResolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Dryad of the Ilysian Grove.\nBecause of the additional Dryad of the Ilysian Grove token, you can play an additional land this turn. \nRepeat.",
+    "url": "https://commanderspellbook.com/combo/573-4572-5478-5702/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Springheart Nantuko",
+     "Gruul Turf",
+     "Oracle of Mul Daya",
+     "Spelunking"
+    ],
+    "id": "573-5449-5478-5702",
+    "identity": "RG",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Springheart Nantuko"
+    ],
+    "notes": "",
+    "popularity": 3252,
+    "prerequisites": "You are able to play a land this turn",
+    "produces": [
+     "Infinite creature tokens",
+     "Infinite landfall triggers",
+     "Infinite creature ETB",
+     "Infinite green mana",
+     "Infinite red mana"
+    ],
+    "requires": [],
+    "steps": "Play Gruul Turf. When it enters untapped due to Spelunking, Gruul Turf and Springheart Nantuko trigger.\nHolding priority, activate Gruul Turf by tapping it, adding {R}{G}.\nResolve the Gruul Turf trigger, returning it from the battlefield to your hand.\nResolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Oracle of Mul Daya.\nBecause of the additional Oracle of Mul Daya token, you can play an additional land this turn. \nRepeat.",
+    "url": "https://commanderspellbook.com/combo/573-5449-5478-5702/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Lotus Cobra",
+     "Omnath, Locus of Rage"
+    ],
+    "id": "880-3470-4862",
+    "identity": "RG",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 2971,
+    "prerequisites": "You control an additional creature.",
+    "produces": [
+     "Near-infinite damage",
+     "Put all lands with a basic land type from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature.\nIf the creature was an Elemental, Omnath triggers, dealing 3 damage to any target.\nResolve the Perilous Forays ability, causing you to search your library for a land card with a basic land type and put it onto the battlefield tapped.\nWhen the land enters the battlefield Lotus Cobra and Omnath trigger.\nResolve the Lotus Cobra trigger, adding {1}.\nResolve the Omnath trigger, creating a creature token.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-3470-4862/"
+   },
+   {
+    "bracket_tag": "S",
+    "cards": [
+     "Glacial Chasm",
+     "Dryad of the Ilysian Grove",
+     "Mole Man, Moloid Master"
+    ],
+    "id": "3946-4572-7705",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "",
+    "missing": [
+     "Glacial Chasm"
+    ],
+    "notes": "",
+    "popularity": 2905,
+    "prerequisites": "You control another land.",
+    "produces": [
+     "Lock",
+     "Prevent all damage that would be dealt to you"
+    ],
+    "requires": [],
+    "steps": "Play Glacial Chasm either from your hand or from your graveyard.\nWhen Glacial Chasm enters the battlefield, its second ability triggers, causing you to sacrifice another land you control.\nPlay any land from your graveyard.\nAt the beginning of your next upkeep, Glacial Chasm's cumulative upkeep ability triggers, allowing you to choose not to pay the cost and sacrifice it instead.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/3946-4572-7705/"
+   },
+   {
+    "bracket_tag": "S",
+    "cards": [
+     "Glacial Chasm",
+     "Oracle of Mul Daya",
+     "Mole Man, Moloid Master"
+    ],
+    "id": "3946-5449-7705",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "",
+    "missing": [
+     "Glacial Chasm"
+    ],
+    "notes": "",
+    "popularity": 2725,
+    "prerequisites": "You control another land.",
+    "produces": [
+     "Lock",
+     "Prevent all damage that would be dealt to you"
+    ],
+    "requires": [],
+    "steps": "Play Glacial Chasm either from your hand or from your graveyard.\nWhen Glacial Chasm enters the battlefield, its second ability triggers, causing you to sacrifice another land you control.\nPlay any land from your graveyard.\nAt the beginning of your next upkeep, Glacial Chasm's cumulative upkeep ability triggers, allowing you to choose not to pay the cost and sacrifice it instead.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/3946-5449-7705/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Springheart Nantuko",
+     "Gruul Turf",
+     "Dryad of the Ilysian Grove",
+     "Horizon Explorer"
+    ],
+    "id": "573-4572-5702-6763",
+    "identity": "RG",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Springheart Nantuko"
+    ],
+    "notes": "",
+    "popularity": 2013,
+    "prerequisites": "You are able to play a land this turn",
+    "produces": [
+     "Infinite creature tokens",
+     "Infinite landfall triggers",
+     "Infinite creature ETB"
+    ],
+    "requires": [],
+    "steps": "Play Gruul Turf. When it enters untapped due to Horizon Explorer, Gruul Turf and Springheart Nantuko trigger.\nHolding priority, activate Gruul Turf by tapping it, adding {R}{G}.\nResolve the Gruul Turf trigger, returning it from the battlefield to your hand.\nResolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Dryad of the Ilysian Grove.\nBecause of the additional Dryad of the Ilysian Grove token, you can play an additional land this turn. \nRepeat.",
+    "url": "https://commanderspellbook.com/combo/573-4572-5702-6763/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Springheart Nantuko",
+     "Gruul Turf",
+     "Oracle of Mul Daya",
+     "Horizon Explorer"
+    ],
+    "id": "573-5449-5702-6763",
+    "identity": "RG",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Springheart Nantuko"
+    ],
+    "notes": "",
+    "popularity": 1841,
+    "prerequisites": "You are able to play a land this turn",
+    "produces": [
+     "Infinite creature tokens",
+     "Infinite landfall triggers",
+     "Infinite creature ETB"
+    ],
+    "requires": [],
+    "steps": "Play Gruul Turf. When it enters untapped due to Horizon Explorer, Gruul Turf and Springheart Nantuko trigger.\nHolding priority, activate Gruul Turf by tapping it, adding {R}{G}.\nResolve the Gruul Turf trigger, returning it from the battlefield to your hand.\nResolve the Springheart Nantuko trigger, causing you to pay {1}{G} to create a token copy of Oracle of Mul Daya.\nBecause of the additional Oracle of Mul Daya token, you can play an additional land this turn. \nRepeat.",
+    "url": "https://commanderspellbook.com/combo/573-5449-5702-6763/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Scute Swarm",
+     "Spelunking"
+    ],
+    "id": "880-2907-5478",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 1708,
+    "prerequisites": "You control at least one additional creature.",
+    "produces": [
+     "Near-infinite creature ETB",
+     "Put all lands with a basic land type from your library onto the battlefield tapped",
+     "Near-infinite creature tokens"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature you control, searching your library for a land card with a basic land type and putting it on the battlefield untapped due to Spelunking.\nWhen the land enters the battlefield, each Scute Swarm you control triggers, creating that many creature token(s).\nActivate the land by tapping it, adding {1}.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-2907-5478/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Kodama of the East Tree",
+     "Arid Archway",
+     "Omnath, Locus of Rage"
+    ],
+    "id": "1479-4862-5621",
+    "identity": "RG",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Kodama of the East Tree"
+    ],
+    "notes": "",
+    "popularity": 1547,
+    "prerequisites": "You are able to play a land this turn.",
+    "produces": [
+     "Infinite creature ETB",
+     "Infinite creature tokens",
+     "Infinite landfall triggers"
+    ],
+    "requires": [],
+    "steps": "Play Arid Archway.\nWhen Arid Archway enters the battlefield, it, Omnath, and Kodama of the East Tree trigger.\nResolve the Kodama of the East Tree trigger, choosing not to put anything from your hand onto the battlefield.\nResolve the Arid Archway trigger, returning it from the battlefield to your hand.\nResolve the Omnath trigger, creating a token.\nWhen the token enters the battlefield, Kodama triggers, putting Arid Archway from your hand onto the battlefield.\nWhen Arid Archway enters the battlefield, it and Omnath trigger.\nRepeat from step 4.",
+    "url": "https://commanderspellbook.com/combo/1479-4862-5621/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Omnath, Locus of Rage",
+     "Spelunking"
+    ],
+    "id": "880-4862-5478",
+    "identity": "RG",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 1035,
+    "prerequisites": "You control at least one additional creature.",
+    "produces": [
+     "Near-infinite damage",
+     "Put all lands with a basic land type from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature you control.\nIf the creature was an Elemental, Omnath triggers, dealing 3 damage to any target.\nResolve the Perilous Forays ability, searching your library for a land card with a basic land type and putting it on the battlefield untapped due to Spelunking.\nWhen the land enters the battlefield, Omnath triggers, creating a creature token.\nActivate the land by tapping it, adding {1}.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-4862-5478/"
+   },
+   {
+    "bracket_tag": "S",
+    "cards": [
+     "Kodama of the East Tree",
+     "Gruul Turf",
+     "Mole Man, Moloid Master"
+    ],
+    "id": "573-1479-7705",
+    "identity": "RG",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Kodama of the East Tree"
+    ],
+    "notes": "",
+    "popularity": 932,
+    "prerequisites": "",
+    "produces": [
+     "Infinite creature ETB",
+     "Infinite creature tokens",
+     "Infinite landfall triggers"
+    ],
+    "requires": [],
+    "steps": "Play Gruul Turf.\nWhen Gruul Turf enters the battlefield, it, Mole Man, and Kodama of the East Tree trigger.\nResolve the Kodama of the East Tree trigger, choosing not to put anything from your hand onto the battlefield.\nResolve the Gruul Turf trigger, returning it from the battlefield to your hand.\nResolve the Mole Man trigger, creating a token.\nWhen the token enters the battlefield, Kodama of the East Tree triggers, putting Gruul Turf from your hand onto the battlefield.\nWhen Gruul Turf enters the battlefield, it and Mole Man trigger.\nRepeat from step 4.",
+    "url": "https://commanderspellbook.com/combo/573-1479-7705/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Lotus Cobra",
+     "Felidar Retreat"
+    ],
+    "id": "880-2692-3470",
+    "identity": "GW",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 920,
+    "prerequisites": "You control an additional creature.",
+    "produces": [
+     "Put all lands with a basic land type from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature, causing you to search your library for a land card with a basic land type and put it onto the battlefield tapped.\nWhen the land enters the battlefield Lotus Cobra and Felidar Retreat trigger.\nResolve the Lotus Cobra trigger, adding {1}.\nResolve the Felidar Retreat trigger, creating a creature token.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-2692-3470/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Kodama of the East Tree",
+     "Arid Archway",
+     "Felidar Retreat"
+    ],
+    "id": "1479-2692-5621",
+    "identity": "GW",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Kodama of the East Tree"
+    ],
+    "notes": "",
+    "popularity": 872,
+    "prerequisites": "You are able to play a land this turn.",
+    "produces": [
+     "Infinite creature ETB",
+     "Infinite creature tokens",
+     "Infinite landfall triggers"
+    ],
+    "requires": [],
+    "steps": "Play Arid Archway.\nWhen Arid Archway enters the battlefield, it, Felidar Retreat, and Kodama of the East Tree trigger.\nResolve the Kodama of the East Tree trigger, choosing not to put anything from your hand onto the battlefield.\nResolve the Arid Archway trigger, returning it from the battlefield to your hand.\nResolve the Felidar Retreat trigger, creating a token.\nWhen the token enters the battlefield, Kodama triggers, putting Arid Archway from your hand onto the battlefield.\nWhen Arid Archway enters the battlefield, it and Felidar Retreat trigger.\nRepeat from step 4.",
+    "url": "https://commanderspellbook.com/combo/1479-2692-5621/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Scute Swarm",
+     "Horizon Explorer"
+    ],
+    "id": "880-2907-6763",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 732,
+    "prerequisites": "You control at least one additional creature.",
+    "produces": [
+     "Near-infinite creature ETB",
+     "Put all lands with a basic land type from your library onto the battlefield tapped",
+     "Near-infinite creature tokens"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature you control, searching your library for a land card with a basic land type and putting it on the battlefield untapped due to Horizon Explorer.\nWhen the land enters the battlefield, each Scute Swarm you control triggers, creating that many creature tokens.\nActivate the land by tapping it, adding {1}.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-2907-6763/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Hazezon, Shaper of Sand",
+     "Kodama of the East Tree",
+     "Arid Archway"
+    ],
+    "id": "1479-2515-5621",
+    "identity": "RGW",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Kodama of the East Tree"
+    ],
+    "notes": "",
+    "popularity": 666,
+    "prerequisites": "You have a Desert land card in hand or in your graveyard that enters the battlefield untapped.",
+    "produces": [
+     "Infinite creature ETB",
+     "Infinite creature tokens",
+     "Infinite landfall triggers"
+    ],
+    "requires": [],
+    "steps": "Play Arid Archway from your hand or your graveyard.\nWhen Arid Archway enters, it, Kodama and Hazezon trigger.\nResolve the Arid Archway trigger, returning it from the battlefield to your hand.\nResolve the Kodama trigger, putting nothing from your hand onto the battlefield.\nResolve the Hazezon trigger, creating two 1/1 Sand Warrior creature tokens.\nWhen the Sand Warriors enter, Kodama triggers twice.\nResolve the first Kodama trigger, putting nothing from your hand onto the battlefield.\nResolve the second Kodama trigger from step 6, putting Arid Archway from your hand onto the battlefield.\nRepeat from step 2.",
+    "url": "https://commanderspellbook.com/combo/1479-2515-5621/"
+   },
+   {
+    "bracket_tag": "S",
+    "cards": [
+     "Kodama of the East Tree",
+     "Arid Archway",
+     "Mole Man, Moloid Master"
+    ],
+    "id": "1479-5621-7705",
+    "identity": "G",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Kodama of the East Tree"
+    ],
+    "notes": "",
+    "popularity": 605,
+    "prerequisites": "",
+    "produces": [
+     "Infinite creature ETB",
+     "Infinite creature tokens",
+     "Infinite landfall triggers"
+    ],
+    "requires": [],
+    "steps": "Play Arid Archway.\nWhen Arid Archway enters the battlefield, it, Mole Man, and Kodama of the East Tree trigger.\nResolve the Kodama of the East Tree trigger, choosing not to put anything from your hand onto the battlefield.\nResolve the Arid Archway trigger, returning it from the battlefield to your hand.\nResolve the Mole Man trigger, creating a token.\nWhen the token enters the battlefield, Kodama of the East Tree triggers, putting Arid Archway from your hand onto the battlefield.\nWhen Arid Archway enters the battlefield, it and Mole Man trigger.\nRepeat from step 4.",
+    "url": "https://commanderspellbook.com/combo/1479-5621-7705/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Felidar Retreat",
+     "Spelunking"
+    ],
+    "id": "880-2692-5478",
+    "identity": "GW",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 545,
+    "prerequisites": "You control at least one additional creature.",
+    "produces": [
+     "Put all lands with a basic land type from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature you control, searching your library for a land card with a basic land type and putting it on the battlefield untapped due to Spelunking.\nWhen the land enters the battlefield, Felidar Retreat triggers, creating a creature token.\nActivate the land by tapping it, adding {1}.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-2692-5478/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Emeria Shepherd",
+     "Aftermath Analyst",
+     "Spelunking",
+     "Zuran Orb"
+    ],
+    "id": "1315-3293-5478-5721",
+    "identity": "GW",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Emeria Shepherd"
+    ],
+    "notes": "You can return all nonland permanents in your graveyard to the battlefield if you control two or more Plains. To do this, have all triggers from Emeria Shepherd target desired permanents. Then, resolve the Plains triggers first to return those cards to the battlefield, causing all other triggers to fizzle on the stack.",
+    "popularity": 533,
+    "prerequisites": "Lands you control can tap to produce at least {3}{G}. You control a Plains.",
+    "produces": [
+     "Infinite creature LTB",
+     "Infinite creature ETB",
+     "Infinite creature sacrifice triggers",
+     "Infinite death triggers",
+     "Infinite lifegain triggers",
+     "Infinite lifegain",
+     "Infinite landfall triggers",
+     "Return all nonland permanents from your graveyard to the battlefield"
+    ],
+    "requires": [],
+    "steps": "Activate any number of lands by tapping them, adding at least {3}{G}.\nActivate Zuran Orb by sacrificing a land.\nRepeat step 2 until you control no lands.\nActivate Aftermath Analyst by paying {3}{G} and sacrificing it, returning all lands from your graveyard to the battlefield untapped due to Spelunking.\nWhen the lands enter, Emeria Shepherd triggers that many times.\nResolve an Emeria Shepherd trigger that was triggered by a Plains, returning Aftermath Analyst from your graveyard to the battlefield.\nResolve all other Emeria Shepherd triggers, returning any number of nonland permanents from your graveyard to either your hand or the battlefield.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/1315-3293-5478-5721/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Omnath, Locus of Rage",
+     "Horizon Explorer"
+    ],
+    "id": "880-4862-6763",
+    "identity": "RG",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 480,
+    "prerequisites": "You control at least one additional creature.",
+    "produces": [
+     "Near-infinite damage",
+     "Put all lands with a basic land type from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature you control.\nIf the creature was an Elemental, Omnath triggers, dealing 3 damage to any target.\nResolve the Perilous Forays ability, searching your library for a land card with a basic land type and putting it on the battlefield untapped due to Horizon Explorer.\nWhen the land enters the battlefield, Omnath triggers, creating a creature token.\nActivate the land by tapping it, adding {1}.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-4862-6763/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Lotus Cobra",
+     "Mole Man, Moloid Master"
+    ],
+    "id": "880-3470-7705",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 358,
+    "prerequisites": "You control an additional creature.",
+    "produces": [
+     "Put all lands with a basic land type from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature, causing you to search your library for a land card with a basic land type and put it onto the battlefield tapped.\nWhen the land enters the battlefield Lotus Cobra and Mole Man trigger.\nResolve the Lotus Cobra trigger, adding {1}\nResolve the Mole Man trigger, creating a creature token.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-3470-7705/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Mole Man, Moloid Master",
+     "Spelunking"
+    ],
+    "id": "880-5478-7705",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 193,
+    "prerequisites": "You control at least one additional creature.",
+    "produces": [
+     "Put all lands with a basic land type from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature you control, searching your library for a land card with a basic land type and putting it on the battlefield untapped due to Spelunking.\nWhen the land enters the battlefield, Mole Man triggers, creating a creature token.\nActivate the land by tapping it, adding {1}.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-5478-7705/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Mole Man, Moloid Master",
+     "Horizon Explorer"
+    ],
+    "id": "880-6763-7705",
+    "identity": "G",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 134,
+    "prerequisites": "You control at least one additional creature.",
+    "produces": [
+     "Put all lands with a basic land type from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature you control, searching your library for a land card with a basic land type and putting it on the battlefield untapped due to Horizon Explorer.\nWhen the land enters the battlefield, Mole Man triggers, creating a creature token.\nActivate the land by tapping it, adding {1}.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-6763-7705/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Emeria Shepherd",
+     "Aftermath Analyst",
+     "Horizon Explorer",
+     "Zuran Orb"
+    ],
+    "id": "1315-3293-5721-6763",
+    "identity": "GW",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Emeria Shepherd"
+    ],
+    "notes": "You can return all nonland permanents in your graveyard to the battlefield if you control two or more Plains. To do this, have all triggers from Emeria Shepherd target desired permanents. Then, resolve the Plains triggers first to return those cards to the battlefield, causing all other triggers to fizzle on the stack.",
+    "popularity": 126,
+    "prerequisites": "Lands you control can tap to produce at least {3}{G}. You control a Plains.",
+    "produces": [
+     "Infinite creature LTB",
+     "Infinite creature ETB",
+     "Infinite creature sacrifice triggers",
+     "Infinite death triggers",
+     "Infinite lifegain triggers",
+     "Infinite lifegain",
+     "Infinite landfall triggers",
+     "Return all nonland permanents from your graveyard to the battlefield"
+    ],
+    "requires": [],
+    "steps": "Activate any number of lands by tapping them, adding at least {3}{G}.\nActivate Zuran Orb by sacrificing a land.\nRepeat step 2 until you control no lands.\nActivate Aftermath Analyst by paying {3}{G} and sacrificing it, returning all lands from your graveyard to the battlefield untapped due to Horizon Explorer.\nWhen the lands enter, Emeria Shepherd triggers that many times.\nResolve an Emeria Shepherd trigger that was triggered by a Plains, returning Aftermath Analyst from your graveyard to the battlefield.\nResolve all other Emeria Shepherd triggers, returning any number of nonland permanents from your graveyard to either your hand or the battlefield.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/1315-3293-5721-6763/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Fertilid",
+     "Lotus Cobra",
+     "Felidar Retreat",
+     "Spelunking"
+    ],
+    "id": "2692-2893-3470-5478",
+    "identity": "GW",
+    "infinite": false,
+    "mana_needed": "{1}{G}",
+    "missing": [
+     "Fertilid"
+    ],
+    "notes": "",
+    "popularity": 112,
+    "prerequisites": "",
+    "produces": [
+     "Near-infinite creature ETB",
+     "Near-infinite creature tokens",
+     "Near-infinite landfall triggers",
+     "Put all basic lands from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Fertilid by paying {1}{G} and removing a +1/+1 counter from it, causing you to search your library for a basic land card and put it on the battlefield untapped due to Spelunking.\nWhen the basic land enters, Lotus Cobra and Felidar Retreat trigger.\nResolve the Lotus Cobra trigger, adding {G}.\nResolve the Felidar Retreat trigger, putting a +1/+1 counter on Fertilid.\nActivate the basic land by tapping it, adding {1}.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/2692-2893-3470-5478/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Perilous Forays",
+     "Felidar Retreat",
+     "Horizon Explorer"
+    ],
+    "id": "880-2692-6763",
+    "identity": "GW",
+    "infinite": false,
+    "mana_needed": "{1}",
+    "missing": [
+     "Perilous Forays"
+    ],
+    "notes": "",
+    "popularity": 106,
+    "prerequisites": "You control at least one additional creature.",
+    "produces": [
+     "Put all lands with a basic land type from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Perilous Forays by paying {1} and sacrificing a creature you control, searching your library for a land card with a basic land type and putting it on the battlefield untapped due to Horizon Explorer.\nWhen the land enters the battlefield, Felidar Retreat triggers, creating a creature token.\nActivate the land by tapping it, adding {1}.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/880-2692-6763/"
+   },
+   {
+    "bracket_tag": "S",
+    "cards": [
+     "Breath of Fury",
+     "Desert Warfare"
+    ],
+    "id": "3259-5717",
+    "identity": "RG",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Breath of Fury"
+    ],
+    "notes": "",
+    "popularity": 57,
+    "prerequisites": "An opponent cannot block creatures you control. You control at least five Deserts.",
+    "produces": [
+     "Infinite combat damage",
+     "Infinite combat phases",
+     "Infinite creature tokens with haste",
+     "Infinite death triggers",
+     "Infinite creature ETB",
+     "Infinite creature LTB",
+     "Infinite mana creatures you control can produce",
+     "Infinite creature sacrifice triggers",
+     "Infinite untap of creatures you control"
+    ],
+    "requires": [],
+    "steps": "At the beginning of your combat phase, Desert Warfare triggers, creating at least five creature tokens.\nDeal combat damage using the creature that has Breath of Fury attached. Breath of Fury triggers, causing you to sacrifice the creature it is attached to, then attach Breath of Fury to a creature token, then causing you to untap all creatures you control and to get an additional combat phase after this one. \nRepeat each combat phase.",
+    "url": "https://commanderspellbook.com/combo/3259-5717/"
+   },
+   {
+    "bracket_tag": "E",
+    "cards": [
+     "Fertilid",
+     "Lotus Cobra",
+     "Felidar Retreat",
+     "Horizon Explorer"
+    ],
+    "id": "2692-2893-3470-6763",
+    "identity": "GW",
+    "infinite": false,
+    "mana_needed": "{1}{G}",
+    "missing": [
+     "Fertilid"
+    ],
+    "notes": "",
+    "popularity": 29,
+    "prerequisites": "",
+    "produces": [
+     "Near-infinite creature ETB",
+     "Near-infinite creature tokens",
+     "Near-infinite landfall triggers",
+     "Put all basic lands from your library onto the battlefield tapped"
+    ],
+    "requires": [],
+    "steps": "Activate Fertilid by paying {1}{G} and removing a +1/+1 counter from it, causing you to search your library for a basic land card and put it on the battlefield untapped due to Horizon Explorer.\nWhen the basic land enters, Lotus Cobra and Felidar Retreat trigger.\nResolve the Lotus Cobra trigger, adding {G}.\nResolve the Felidar Retreat trigger, putting a +1/+1 counter on Fertilid.\nActivate the basic land by tapping it, adding {1}.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/2692-2893-3470-6763/"
+   },
+   {
+    "bracket_tag": "B",
+    "cards": [
+     "Fastbond",
+     "Zuran Orb",
+     "Mole Man, Moloid Master"
+    ],
+    "id": "1315-1850-7705",
+    "identity": "G",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Fastbond"
+    ],
+    "notes": "If the land can tap for mana once it enters the battlefield, you can do so for infinite mana.",
+    "popularity": 0,
+    "prerequisites": "",
+    "produces": [
+     "Infinite creature ETB",
+     "Infinite creature tokens",
+     "Infinite landfall triggers",
+     "Infinite lifegain",
+     "Infinite lifegain triggers",
+     "Infinite mana lands you control that enter the battlefield untapped can produce"
+    ],
+    "requires": [],
+    "steps": "Activate Zuran Orb by sacrificing a land, causing you to gain 2 life.\nPlay the land from your graveyard, causing Fastbond to trigger. Mole Man also triggers.\nResolve the Fastbond trigger, dealing 1 damage to you.\nResolve the Mole Man trigger, creating a 1/1 green Minion creature named Moloid that mills a card when it attacks.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/1315-1850-7705/"
+   },
+   {
+    "bracket_tag": "B",
+    "cards": [
+     "Fastbond",
+     "Zuran Orb",
+     "Conduit of Worlds"
+    ],
+    "id": "1315-1850-4935",
+    "identity": "G",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Fastbond"
+    ],
+    "notes": "If the land can tap for mana once it enters the battlefield, you can do so for infinite mana.",
+    "popularity": 0,
+    "prerequisites": "",
+    "produces": [
+     "Infinite lifegain triggers",
+     "Infinite lifegain",
+     "Infinite landfall triggers",
+     "Infinite mana lands you control that enter the battlefield untapped can produce"
+    ],
+    "requires": [],
+    "steps": "Activate Zuran Orb by sacrificing a land, causing you to gain 2 life.\nPlay the land from your graveyard, causing Fastbond to trigger.\nResolve the Fastbond trigger, dealing 1 damage to you.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/1315-1850-4935/"
+   },
+   {
+    "bracket_tag": "B",
+    "cards": [
+     "Fastbond",
+     "Zuran Orb",
+     "Ramunap Excavator"
+    ],
+    "id": "1315-1850-4426",
+    "identity": "G",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Fastbond"
+    ],
+    "notes": "If the land can tap for mana once it enters the battlefield, you can do so for infinite mana.",
+    "popularity": 0,
+    "prerequisites": "",
+    "produces": [
+     "Infinite lifegain",
+     "Infinite lifegain triggers",
+     "Infinite landfall triggers",
+     "Infinite mana lands you control that enter the battlefield untapped can produce"
+    ],
+    "requires": [],
+    "steps": "Activate Zuran Orb by sacrificing a land, causing you to gain 2 life.\nPlay the land from your graveyard, causing Fastbond to trigger.\nResolve the Fastbond trigger, dealing 1 damage to you.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/1315-1850-4426/"
+   },
+   {
+    "bracket_tag": "B",
+    "cards": [
+     "Fastbond",
+     "Zuran Orb",
+     "Ancient Greenwarden"
+    ],
+    "id": "1315-1850-4482",
+    "identity": "G",
+    "infinite": true,
+    "mana_needed": "",
+    "missing": [
+     "Fastbond"
+    ],
+    "notes": "If the land can tap for mana once it enters the battlefield, you can do so for infinite mana.",
+    "popularity": 0,
+    "prerequisites": "",
+    "produces": [
+     "Infinite lifegain",
+     "Infinite lifegain triggers",
+     "Infinite landfall triggers",
+     "Infinite mana lands you control that enter the battlefield untapped can produce"
+    ],
+    "requires": [],
+    "steps": "Activate Zuran Orb by sacrificing a land, causing you to gain 2 life.\nPlay the land from your graveyard, causing Fastbond to trigger.\nResolve the Fastbond trigger, dealing 1 damage to you.\nRepeat.",
+    "url": "https://commanderspellbook.com/combo/1315-1850-4482/"
+   }
+  ],
+  "commanders": [
+   "Yuma, Proud Protector"
+  ],
+  "included": []
+ },
  "3c6ad12881b070d1": {
   "almost": [
    {

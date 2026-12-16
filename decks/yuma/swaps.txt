@@ -3,15 +3,18 @@
 # archidekt-version: 2026-03-17T21:17:41.771263Z
 
 # Paired in cuts.txt
+Cactusfolk Sureshot -> King Solomon's Frogs [buy]  # O-Ring's replacement (O-Ring already cut below; Sureshot is the room, provisional). Flash, exiles a 3+ MV permanent from each opponent; legendary, survives Urza's Ruinous Blast
+Overwhelming Stampede -> Austere Command [buy]  # choose two: creatures MV 4+ plus artifacts or enchantments keeps our small engines and 0-MV Plant tokens. Stampede is the lowest-synergy card
+Decimate -> Avengers Disassembled [buy]  # 3 dmg to each creature and/or destroy own land: Yuma cost -1, basic landfall, Plant with a Desert/Dune Chanter. Decimate needs all four targets
 The Mending of Dominaria -> Mole Man, Moloid Master [buy]  # msh, buy EUR2.86
 
 # From the local list (no pairing recorded in cuts.txt)
 - Elvish Rejuvenator
 - 2x Forest
 - Knight of the White Orchid
+- Oblivion Ring
 - Mountain
 - Nature's Lore
-- Oblivion Ring
 - Sevinne's Reclamation
 - Terramorphic Expanse
 - Vengeful Regrowth
