@@ -5,6 +5,7 @@
 # Paired in cuts.txt
 Cactusfolk Sureshot -> King Solomon's Frogs [buy]  # O-Ring's replacement (O-Ring already cut below; Sureshot is the room, provisional). Flash, exiles a 3+ MV permanent from each opponent
 Overwhelming Stampede -> Austere Command [buy]  # choose two: creatures MV 4+ plus artifacts or enchantments keeps our small engines and 0-MV Plant tokens. Stampede is the lowest-synergy card
+Mosswort Bridge -> Ondu Inversion [buy]  # tapland for tapland, keeps every Desert; late game a full nonland wipe. Note: in the graveyard it's a sorcery, so no Yuma discount
 Decimate -> Avengers Disassembled [buy]  # 3 dmg to each creature and/or destroy own land: Yuma cost -1, basic landfall, Plant with a Desert/Dune Chanter. Decimate needs all four targets
 The Mending of Dominaria -> Mole Man, Moloid Master [buy]  # msh, buy EUR2.86
 
